@@ -120,7 +120,7 @@ export interface Experience {
 export const experience: Experience[] = [
   {
     period: "2025 — now",
-    title: "Solo Developer",
+    title: "AI Agent Explorer",
     description:
       "Building and operating AI agent projects and businesses.",
   },

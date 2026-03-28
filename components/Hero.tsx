@@ -12,7 +12,7 @@ export default function Hero() {
           <p>
             Hi, I am Tian, currently graduating from University of Waterloo with a degree in Computer Science. 
             <br />
-            I am now a solo developer building AI agent projects and businesses.
+            I am now exploring and building projects and businesses related to AI agents.
           </p>
         </div>
 
